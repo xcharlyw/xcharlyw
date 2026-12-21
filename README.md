@@ -27,9 +27,9 @@
 ### VX Suite
 
 * **[SoulVX](https://soulvx.app)** — Bookings, invoices, and finances for DJs, freelancers, and small businesses. iOS, Android, and web from one Expo codebase, Supabase with row-level security, Gemini for reading receipts, Apple Watch app, and widgets. *Live, in TestFlight, Google OAuth verified.*
-* **[SampleVX]([#](https://samplevx.vercel.app/))** — Make beats on the go: a small Ableton-style music studio for iPhone and the web, with AI vocals, stem separation, and an AI arranger. *[Try it in the browser](#).*
-* **[SetVX]([#](https://github.com/xcharlyw/setvx))** — Free DJ set timer for iPhone and Apple Watch: countdown, haptic alerts, calendar sync, and Rekordbox import.
-* **[GridVX]([#](https://github.com/xcharlyw/gridvx))** — Mac app that finds a track's real BPM and beatgrid, flags off-grid tempos in Rekordbox, and exports the corrected grid.
+* **[SampleVX](https://samplevx.vercel.app/))** — Make beats on the go: a small Ableton-style music studio for iPhone and the web, with AI vocals, stem separation, and an AI arranger. *[Try it in the browser](#).*
+* **[SetVX](https://github.com/xcharlyw/setvx))** — Free DJ set timer for iPhone and Apple Watch: countdown, haptic alerts, calendar sync, and Rekordbox import.
+* **[GridVX](https://github.com/xcharlyw/gridvx))** — Mac app that finds a track's real BPM and beatgrid, flags off-grid tempos in Rekordbox, and exports the corrected grid.
 
 ### Utilities
 
