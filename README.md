@@ -33,7 +33,7 @@
 
 ### Utilities
 
-* **[Mac NoSleep](#)** — Keep your Mac awake from the Mac or your iPhone: timers, schedules, external drives, remote control over Tailscale.
+* **[Mac NoSleep](https://github.com/xcharlyw/mac-nosleep)** — Keep your Mac awake from the Mac or your iPhone: timers, schedules, external drives, remote control over Tailscale.
 
 <br />
 
