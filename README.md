@@ -39,9 +39,9 @@
 
 <!-- SampleVX Live Demo GIF: recommended 5-8s loop, under 5 MB -->
 <div align="center">
-  <img src="./assets/samplevx-demo.gif" alt="SampleVX beat-making studio running in the browser" width="100%" />
+  <img src="./assets/samplevx-demo.gif" alt="SampleVX running in the browser: arrangement playing, mixer, and AI arranger" width="100%" />
   <br />
-  <sub><b>SampleVX</b> — Browser studio demo: pads, stem separation, and AI arranger.</sub>
+  <sub><b>SampleVX</b> — Browser studio demo: arrangement, mixer, and AI arranger.</sub>
 </div>
 
 <br />
@@ -50,14 +50,14 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./assets/soulvx-preview.png" alt="SoulVX mobile and Apple Watch finance dashboard" width="100%" />
+      <img src="./assets/soulvx-preview.png" alt="SoulVX mobile app: bookings pipeline, finance dashboard, and transactions" width="100%" />
       <br />
-      <sub><b>SoulVX</b> — Mobile, web &amp; WatchKit</sub>
+      <sub><b>SoulVX</b> — Bookings, invoices &amp; finances</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="./assets/setvx-preview.png" alt="SetVX DJ set timer on iPhone and Apple Watch" width="100%" />
+      <img src="./assets/setvx-preview.png" alt="SetVX DJ set timer and gig list on iPhone" width="100%" />
       <br />
-      <sub><b>SetVX</b> — iPhone &amp; Apple Watch timer</sub>
+      <sub><b>SetVX</b> — DJ set timer on iPhone</sub>
     </td>
   </tr>
 </table>
