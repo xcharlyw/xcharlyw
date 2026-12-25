@@ -1,75 +1,64 @@
-<div align="center">
-  <!-- Hero Banner: recommended ~1200x320px -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.png">
-    <img alt="Karl Wimmer — NVROFF" src="./assets/hero-banner-dark.png" width="100%">
-  </picture>
+<p align="center">
+  <img src="./assets/charly-banner.gif" width="100%" alt="I build web apps, Mac apps, iPhone apps and a desk robot with AI agents.">
+</p>
 
-  <h1>Karl Wimmer</h1>
-  <p>
-    Developer from Vienna building AI-powered apps under <strong>NVROFF</strong>.<br />
-    I build with AI coding agents (Claude, Muse) and review every change myself.
-  </p>
+<h1 align="center">Hi, I'm Charly</h1>
 
-  <p>
-    <a href="https://soulvx.app">soulvx.app</a> ·
-    <a href="https://instagram.com/nvroff.app">@nvroff.app</a> ·
-    <a href="#projects">Projects</a> ·
-    <a href="#stack">Stack</a>
-  </p>
-</div>
+<p align="center">
+  Developer from Vienna, building AI-powered apps under <b>NVROFF</b>.<br>
+  AI agents (Claude, Muse) write with me. I review every change myself.
+</p>
+
+<p align="center">
+  <a href="https://x.com/xcharlyw"><img alt="X: @xcharlyw" src="https://img.shields.io/badge/X-@xcharlyw-D4FF1A?style=flat-square&labelColor=0C0C0E"></a>
+  <a href="https://soulvx.app"><img alt="App: soulvx.app" src="https://img.shields.io/badge/app-soulvx.app-D4FF1A?style=flat-square&labelColor=0C0C0E"></a>
+  <a href="https://instagram.com/nvroff.app"><img alt="Instagram: @nvroff.app" src="https://img.shields.io/badge/Instagram-@nvroff.app-D4FF1A?style=flat-square&labelColor=0C0C0E"></a>
+</p>
 
 ---
 
-## Projects
+## Start here: Night Shift
 
-### VX Suite
+<a href="https://github.com/xcharlyw/night-shift"><img src="https://raw.githubusercontent.com/xcharlyw/night-shift/main/assets/night-shift-banner.gif" width="100%" alt="Night Shift: you sleep, your AI agent works on your apps."></a>
 
-* **[SoulVX](https://soulvx.app)** — Bookings, invoices, and finances for DJs, freelancers, and small businesses. iOS, Android, and web from one Expo codebase, Supabase with row-level security, Gemini for reading receipts, Apple Watch app, and widgets. *Live, in TestFlight, Google OAuth verified.*
-* **[SampleVX](https://samplevx.vercel.app/)** — Make beats on the go: a small Ableton-style music studio for iPhone and the web, with AI vocals, stem separation, and an AI arranger.
-* **SetVX** — Free DJ set timer for iPhone and Apple Watch: countdown, haptic alerts, calendar sync, and Rekordbox import.
-* **GridVX** — Mac app that finds a track's real BPM and beatgrid, flags off-grid tempos in Rekordbox, and exports the corrected grid.
+**One prompt that lets an AI agent work on your apps every night.** You wake up to small pull requests, and nothing is merged without you. Free to copy.
 
-### Utilities
+**[Get the prompt](https://github.com/xcharlyw/night-shift)**
 
-* **Mac NoSleep** — Keep your Mac awake from the Mac or your iPhone: timers, schedules, external drives, remote control over Tailscale.
+## What I'm building
 
-<br />
+| App | What it does | Runs on |
+|---|---|---|
+| **[SoulVX](https://soulvx.app)** | Bookings, invoices and finances for DJs, freelancers and small businesses. AI reads the receipts. | iOS, Android, web, Apple Watch |
+| **[SampleVX](https://samplevx.vercel.app/)** | A small music studio for beats on the go, with AI vocals, stem separation and an AI arranger. | iPhone, web |
+| **SetVX** | Free DJ set timer with countdown, haptic alerts and Rekordbox import. | iPhone, Apple Watch |
+| **GridVX** | Finds a track's real BPM and beatgrid and exports the corrected grid for Rekordbox. | Mac |
+| **Mac NoSleep** | Keeps your Mac awake, controlled from the Mac or your iPhone. | Mac, iPhone |
 
-<!-- SampleVX Live Demo GIF: recommended 5-8s loop, under 5 MB -->
-<div align="center">
-  <img src="./assets/samplevx-demo.gif" alt="SampleVX running in the browser: arrangement playing, mixer, and AI arranger" width="100%" />
-  <br />
-  <sub><b>SampleVX</b> — Browser studio demo: arrangement, mixer, and AI arranger.</sub>
-</div>
+<p align="center">
+  <img src="./assets/samplevx-demo.gif" alt="SampleVX running in the browser: arrangement playing, mixer, and AI arranger" width="100%"><br>
+  <sub><b>SampleVX</b> in the browser: arrangement, mixer and AI arranger</sub>
+</p>
 
-<br />
-
-<!-- Side-by-side SoulVX & SetVX Screenshots -->
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./assets/soulvx-preview.png" alt="SoulVX mobile app: bookings pipeline, finance dashboard, and transactions" width="100%" />
-      <br />
-      <sub><b>SoulVX</b> — Bookings, invoices &amp; finances</sub>
+      <img src="./assets/soulvx-preview.png" alt="SoulVX mobile app: bookings pipeline, finance dashboard, and transactions" width="100%"><br>
+      <sub><b>SoulVX</b>: bookings, invoices and finances</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="./assets/setvx-preview.png" alt="SetVX DJ set timer and gig list on iPhone" width="100%" />
-      <br />
-      <sub><b>SetVX</b> — DJ set timer on iPhone</sub>
+      <img src="./assets/setvx-preview.png" alt="SetVX DJ set timer and gig list on iPhone" width="100%"><br>
+      <sub><b>SetVX</b>: DJ set timer on iPhone</sub>
     </td>
   </tr>
 </table>
-
----
 
 ## Stack
 
 `TypeScript` · `React Native / Expo` · `Next.js` · `Supabase (Postgres, RLS, Edge Functions)` · `Vercel` · `Swift / SwiftUI / WatchKit` · `Python` · `Gemini & Claude APIs` · `Stripe / RevenueCat` · `Web Audio`
 
----
+## After dark
 
-## Also
+Hard techno DJ and producer as **Carl Haze**, on my own label **DRKNSS Music**.
 
-Hard techno DJ and producer as **Carl Haze** · label **DRKNSS Music**
+<p align="center"><sub>I post what I build, and what breaks, on <a href="https://x.com/xcharlyw">X</a>.</sub></p>
